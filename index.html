@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Lilian">
+        <title>User Information Form</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Nunito">
+    </head>
+    <body>
+        <h1>User Information Form</h1>
+        <form action="results.html" method="GET" enctype="multipart/form-data">
+            <div>
+                <label class="wrap">
+                    First Name:
+                    <input type="text" name="fname" id="fname" placeholder="First Name" required>
+                </label>
+            </div>
+            <div>
+                <label class="wrap">
+                    Last name:
+                    <input type="text" name="lname" id="lname" placeholder="Last Name" required>
+                </label>
+            </div>
+            <div>
+                <label class="wrap">
+                    Email:
+                    <input type="email" name="email" id="email" placeholder="Email" required>
+                </label>
+            </div>
+            <div>
+                <label class="wrap">
+                    Age:
+                    <input type="number" name="age" id="age" min="18" max="130" step="2" placeholder="Enter Age" required>
+                </label>
+            </div>
+            <div>
+                <label class="wrap">
+                    Birthday:
+                    <input type="date" name="date" id="date" required min="2022-01-01">
+                </label>
+            </div>
+            <div class="form-group">
+                <label for="phoneNumber">Phone:</label>
+                <input type="tel" name="phoneNumber" id="phoneNumber">
+            </div>
+            <div class="form-group">
+                <label>Favorite Season:</label>
+                <div class="options">
+                    <label>
+                        Winter
+                        <input type="checkbox" name="Winter" id="Winter">
+                    </label>
+                    <label>
+                        Summer
+                        <input type="checkbox" name="Summer" id="Summer">
+                    </label>
+                    <label>
+                        Spring
+                        <input type="checkbox" name="Spring" id="Spring">
+                    </label>
+                    <label>
+                        Fall
+                        <input type="checkbox" name="Fall" id="Fall">
+                    </label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Preferred Time:</label>
+                <div class="options">
+                    <label>
+                        Night
+                        <input type="radio" name="preference" id="night" value="Night">
+                    </label>
+                    <label>
+                        Day
+                        <input type="radio" name="preference" id="day" value="Day">
+                    </label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="faveDay">Favorite Weekday:</label>
+                <select name="faveDay" id="faveDay" multiple>
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                    <option value="Saturday">Saturday</option>
+                    <option value="Sunday">Sunday</option>
+                </select>
+            </div>
+            <div>
+                <label class="wrap">
+                    User name:
+                    <input type="text" name="username" id="username" placeholder="Username" required>
+                </label>
+            </div>
+            <div>
+                <label class="wrap">
+                    Password:
+                    <input type="password" name="password" id="password" placeholder="Password" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label for="opinion">Comments:</label>
+                <textarea name="opinion" id="opinion" placeholder="Tell us what you think"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="webUrl">URL:</label>
+                <input type="url" name="webUrl" id="webUrl">
+            </div>
+            <div class="form-group">
+                <label for="favecolor">Favorite Color:</label>
+                <input type="color" name="favecolor" id="favecolor">
+            </div>
+            <div class="form-group">
+                <label for="fileUpload">Upload a File</label>
+                <input type="file" name="fileUpload" id="fileUpload">
+            </div>
+            <input type="hidden" name="sessionId" id="sessionId" value="secretRandomNumberUsedtoManageTheSession">
+            <div>
+                <button type="reset">Reset</button>
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </body>
+</html>
